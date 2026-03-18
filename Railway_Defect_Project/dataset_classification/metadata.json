@@ -1,0 +1,42 @@
+{
+  "classes": [
+    "squats_fissuration",
+    "flakings",
+    "spalling",
+    "shellings"
+  ],
+  "class_to_idx": {
+    "squats_fissuration": 0,
+    "flakings": 1,
+    "spalling": 2,
+    "shellings": 3
+  },
+  "counts": {
+    "squats_fissuration": {
+      "train": 1318,
+      "val": 283,
+      "test": 283
+    },
+    "flakings": {
+      "train": 1980,
+      "val": 424,
+      "test": 425
+    },
+    "spalling": {
+      "train": 203,
+      "val": 44,
+      "test": 44
+    },
+    "shellings": {
+      "train": 90,
+      "val": 20,
+      "test": 20
+    }
+  },
+  "class_weights": {
+    "0": 0.6811,
+    "1": 0.4534,
+    "2": 4.4224,
+    "3": 9.975
+  }
+}

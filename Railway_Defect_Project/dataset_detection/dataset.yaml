@@ -1,0 +1,12 @@
+path: ./dataset_detection
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+
+names:
+  0: squats_fissuration
+  1: flakings
+  2: spalling
+  3: shellings
